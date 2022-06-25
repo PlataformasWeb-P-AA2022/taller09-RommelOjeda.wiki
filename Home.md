@@ -16,12 +16,12 @@ La mayoría de las aplicaciones de software, incluidas las aplicaciones basadas 
 1. Enrutamiento de URL
 2. Plantillas / vistas
 3. Interacción de la base de datos
-- Controles de formulario
-- Manipulación DOM
-- Solicitudes asíncronas
-- Validación de entrada
-- Gestión de usuarios
-- Gestión de sesiones
+4. Controles de formulario
+5. Manipulación DOM
+6. Solicitudes asíncronas
+7. Validación de entrada
+8. Gestión de usuarios
+9. Gestión de sesiones
 
 ## Clasificación de Frameworks
 
