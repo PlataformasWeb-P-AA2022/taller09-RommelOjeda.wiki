@@ -16,3 +16,7 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 - Node.js es un entorno que le permite ejecutar código JavaScript en el lado del servidor. Está basado en eventos y es asíncrono. Es extremadamente rápido y, si bien es de un solo subproceso, es altamente escalable. Por estas razones, Node.js es extremadamente popular y tiene una gran comunidad. Node.js es especialmente valioso porque ofrece la capacidad de usar Javascript en todas partes: front-end, de nivel medio o del lado del servidor.
 
 ![Texto alternativo opcional si no se carga la imagen](http://blog.evidaliahost.com/wp-content/uploads/2015/05/nodejs-logo.png)
+
+### .Net es gratuito, multiplataforma y permite la construcción de diferentes tipos de aplicaciones. Mientras tanto, tiene una API consistente común a todas las implementaciones de .NET. Hay una comunidad grande y próspera a la que puede acudir para obtener ayuda. También es independiente del anfitrión y ligero. Los casos de uso típicos son web, móvil, escritorio, juegos e IoT.
+
+![Texto alternativo opcional si no se carga la imagen](https://www.programaenlinea.net/wp-content/uploads/2020/07/net-1.png)
