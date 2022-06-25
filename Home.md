@@ -41,6 +41,22 @@ Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumo
 
      - El código fuente del marco para acampar tiene un tamaño de solo 4 KB, lo que lo convierte en el marco Ruby más ligero de Internet. Aparte de su tamaño, acampar también ha sido popular desde que fue escrito por un programador no identificado que desapareció en agosto de 2009.
 
+##### Ventajas
+- Cuenta con código libre.
+- Tiene una extensa comunidad detrás de él que la respalda.
+- Favorece en el ahorro de líneas de código.
+- Tiene una forma más fácil de interactuar con
+##### Desventajas
+- No es un lenguaje muy conocido.
+- Primero se tiene que aprender el lenguaje Ruby.
+##### ORM
+Sequel
+
+- Sequel proporciona seguridad de subprocesos, agrupación de conexiones y un DSL conciso para la construcción de consultas SQL y esquemas de tabla.
+- Sequel incluye una capa completa de ORM para mapeos de tablas a objetos Ruby.
+- Sequel es compatible con funciones de base de datos avanzadas como sentencias, variables enlazadas, procedimientos almacenados, confirmación de dos fases, aislamiento de transacciones y fragmentación de bases de datos.
+- Actualmente, Sequel tiene adaptadores para ADO, Amalgalite, IBM_DB, JDBC, MySQL, Mysql2, ODBC, Oracle, PostgreSQL, SQLAnywhere, SQLite3 y TinyTDS.
+
 ### Python
 Python es un lenguaje de programación web de alto nivel basado en un código compacto, pero con una sintaxis fácil de entender.
 
