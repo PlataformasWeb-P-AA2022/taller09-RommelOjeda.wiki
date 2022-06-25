@@ -9,6 +9,20 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 
 > Los Frameworks permiten entregar un proyecto en menos tiempo y con un código más limpio, cuya eficacia ya ha sido comprobada.
 
+### Características de los Frameworks
+
+> La mayoría de las aplicaciones de software, incluidas las aplicaciones basadas en la web, tienen una serie de características o funcionalidades muy similares.
+
+- Enrutamiento de URL
+- Plantillas / vistas
+- Interacción de la base de datos
+- Controles de formulario
+- Manipulación DOM
+- Solicitudes asíncronas
+- Validación de entrada
+- Gestión de usuarios
+- Gestión de sesiones
+
 ## Clasificación de Frameworks
 
 ### jQuery
