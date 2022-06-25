@@ -23,7 +23,7 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 8. Gestión de usuarios
 9. Gestión de sesiones
 
-## Clasificación de Frameworks
+## Frameworks más Usados
 
 ### jQuery
 - jQuery es una biblioteca de JavaScript rápida, pequeña y rica en funciones. Hace que cosas como el recorrido y la manipulación de documentos HTML, el manejo de eventos, la animación y Ajax sean mucho más simples con una API fácil de usar que funciona en una multitud de navegadores. Con una combinación de versatilidad y extensibilidad, jQuery ha cambiado la forma en que millones de personas escriben JavaScript.
@@ -45,6 +45,24 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 - Angular es uno de los marcos web populares para el desarrollo front-end. Permite la construcción de aplicaciones web altamente escalables y de alto rendimiento. Está especialmente diseñado para simplificar la creación de interfaces de usuario y superar las restricciones de otras tecnologías existentes. Angular es el más adecuado para la mayoría de las aplicaciones web empresariales y dinámicas.
 
 ![Texto alternativo opcional si no se carga la imagen](https://res.cloudinary.com/practicaldev/image/fetch/s--DYfpZirq--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/990/1%2AOc2PsJ-QKOUG2I8J3HNmWQ.png)
+
+## Clasificación de los Frameworks
+
+### Ruby
+Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumoto a mediados de los años noventa. Este sencillo lenguaje de programación orientado a objetos tiene una gran acojida por ofrecer una escritura dinámica y permitir reflexión sobre los objetos y las listas, sino también gracias a su recolector de basura automático.
+
+#### Frameworks para Ruby
+- Ruby on Rails
+
+Es considerado como uno de los mejores frameworks ruby. Fue el lenguaje principal en el desarrollo de grandes proyectos como Twitter y ayudó a que el idioma impulsara a la comunidad. A menudo denominado Rails, Ruby on Rails es un marco de desarrollo web con una estructura de control MVC.
+
+- Sinatra
+
+Es el mejor framework ruby ​​disponible en el mercado para el desarrollo web. Sinatra es un DSL simple y fácil de usar escrito en Ruby y a menudo se usa popularmente en lugar de Ruby on Rails como marco de desarrollo web.
+
+- Camping
+
+El código fuente del marco para acampar tiene un tamaño de solo 4 KB, lo que lo convierte en el marco Ruby más ligero de Internet. Aparte de su tamaño, acampar también ha sido popular desde que fue escrito por un programador no identificado que desapareció en agosto de 2009.
 
 ## Bibliografía
 
