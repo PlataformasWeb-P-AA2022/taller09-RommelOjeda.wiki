@@ -13,9 +13,9 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 
 La mayoría de las aplicaciones de software, incluidas las aplicaciones basadas en la web, tienen una serie de características o funcionalidades muy similares.
 
-- Enrutamiento de URL
-- Plantillas / vistas
-- Interacción de la base de datos
+1. Enrutamiento de URL
+2. Plantillas / vistas
+3. Interacción de la base de datos
 - Controles de formulario
 - Manipulación DOM
 - Solicitudes asíncronas
