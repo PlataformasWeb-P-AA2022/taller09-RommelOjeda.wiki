@@ -23,29 +23,6 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 8. Gestión de usuarios
 9. Gestión de sesiones
 
-## Frameworks más Usados
-
-### jQuery
-- jQuery es una biblioteca de JavaScript rápida, pequeña y rica en funciones. Hace que cosas como el recorrido y la manipulación de documentos HTML, el manejo de eventos, la animación y Ajax sean mucho más simples con una API fácil de usar que funciona en una multitud de navegadores. Con una combinación de versatilidad y extensibilidad, jQuery ha cambiado la forma en que millones de personas escriben JavaScript.
-
-![Texto alternativo opcional si no se carga la imagen](https://www.acens.com/comunicacion/wp-content/images/2016/12/word-image-1.png)
-
-### Node.js
-
-- Node.js es un entorno que le permite ejecutar código JavaScript en el lado del servidor. Está basado en eventos y es asíncrono. Es extremadamente rápido y, si bien es de un solo subproceso, es altamente escalable. Por estas razones, Node.js es extremadamente popular y tiene una gran comunidad. Node.js es especialmente valioso porque ofrece la capacidad de usar Javascript en todas partes: front-end, de nivel medio o del lado del servidor.
-
-![Texto alternativo opcional si no se carga la imagen](http://blog.evidaliahost.com/wp-content/uploads/2015/05/nodejs-logo.png)
-
-### .Net
-- .Net es gratuito, multiplataforma y permite la construcción de diferentes tipos de aplicaciones. Mientras tanto, tiene una API consistente común a todas las implementaciones de .NET. Hay una comunidad grande y próspera a la que puede acudir para obtener ayuda. También es independiente del anfitrión y ligero. Los casos de uso típicos son web, móvil, escritorio, juegos e IoT.
-
-![Texto alternativo opcional si no se carga la imagen](https://www.programaenlinea.net/wp-content/uploads/2020/07/net-1.png)
-
-### Angular
-- Angular es uno de los marcos web populares para el desarrollo front-end. Permite la construcción de aplicaciones web altamente escalables y de alto rendimiento. Está especialmente diseñado para simplificar la creación de interfaces de usuario y superar las restricciones de otras tecnologías existentes. Angular es el más adecuado para la mayoría de las aplicaciones web empresariales y dinámicas.
-
-![Texto alternativo opcional si no se carga la imagen](https://res.cloudinary.com/practicaldev/image/fetch/s--DYfpZirq--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/990/1%2AOc2PsJ-QKOUG2I8J3HNmWQ.png)
-
 ## Clasificación de los Frameworks
 
 ### Ruby
