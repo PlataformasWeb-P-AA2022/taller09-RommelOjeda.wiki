@@ -98,6 +98,9 @@ SQLAlchemy
 - El ORM SQLAlchemy es uno de los mejores ORM para aplicaciones a gran escala. Organizaciones como Yelp!, DropBox, reddit, Survey Monkey y The OpenStack Project utilizan el ORM SQLAlchemy en su pila tecnológica.
 - Generalmente, el ORM SQLAlchemy se usa junto con el marco web Flask en la comunidad. Las grandes bases de datos traen problemas de rendimiento. Este ORM ayuda a realizar consultas CRUD (crear, leer, actualizar y eliminar) complejas en bases de datos gigantes con facilidad y eficiencia.
 
+#### Instalacion
+> Instalar SQLAlchemy mediante consola con el siguiente comando: **pip install SQLAlchemy**
+
 #### Documentación
 [Documentacion Oficial](https://docs.sqlalchemy.org/en/14/)
 
