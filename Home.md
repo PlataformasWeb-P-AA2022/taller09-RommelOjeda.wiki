@@ -28,6 +28,8 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 ### Ruby
 Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumoto a mediados de los años noventa. Este sencillo lenguaje de programación orientado a objetos tiene una gran acojida por ofrecer una escritura dinámica y permitir reflexión sobre los objetos y las listas, sino también gracias a su recolector de basura automático.
 
+![texto_alternativo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJillpAYPESGbhKzVWF6edfLioGahiQeIP46YwRQVCmindvrwmafI2MzG0MRj2Qe67rg&usqp=CAU)
+
 #### Frameworks para Ruby
 - Ruby on Rails
 
