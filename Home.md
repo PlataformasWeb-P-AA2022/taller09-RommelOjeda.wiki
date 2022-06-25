@@ -65,7 +65,7 @@ Sequel
 ### Python
 Python es un lenguaje de programación web de alto nivel basado en un código compacto, pero con una sintaxis fácil de entender.
 
-![texto_alternativo](https://geekflare.com/wp-content/uploads/2019/03/python-framework-1200x385.jpg)
+![texto_alternativo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaDfjwKjTxEQuFE8Nbho_LcWMczugGjCDL4XGJtGS-vRRn6xENU0N1FdRN0RLAh4u-3A&usqp=CAU)
 
 #### Frameworks para Python
 - DJANGO
