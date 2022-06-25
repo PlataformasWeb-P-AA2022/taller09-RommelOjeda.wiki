@@ -11,7 +11,7 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 
 ### Características de los Frameworks
 
-> La mayoría de las aplicaciones de software, incluidas las aplicaciones basadas en la web, tienen una serie de características o funcionalidades muy similares.
+- La mayoría de las aplicaciones de software, incluidas las aplicaciones basadas en la web, tienen una serie de características o funcionalidades muy similares.
 
 - Enrutamiento de URL
 - Plantillas / vistas
