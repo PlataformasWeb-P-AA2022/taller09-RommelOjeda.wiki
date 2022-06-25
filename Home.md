@@ -58,11 +58,13 @@ Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumo
 
 - Sinatra
 
-Es el mejor framework ruby ​​disponible en el mercado para el desarrollo web. Sinatra es un DSL simple y fácil de usar escrito en Ruby y a menudo se usa popularmente en lugar de Ruby on Rails como marco de desarrollo web.
+     - Es el mejor framework ruby ​​disponible en el mercado para el desarrollo web. Sinatra es un DSL simple y fácil de usar escrito en Ruby y a menudo se usa popularmente en lugar de Ruby on Rails como marco de desarrollo web.
 
 - Camping
 
-El código fuente del marco para acampar tiene un tamaño de solo 4 KB, lo que lo convierte en el marco Ruby más ligero de Internet. Aparte de su tamaño, acampar también ha sido popular desde que fue escrito por un programador no identificado que desapareció en agosto de 2009.
+     - El código fuente del marco para acampar tiene un tamaño de solo 4 KB, lo que lo convierte en el marco Ruby más ligero de Internet. Aparte de su tamaño, acampar también ha sido popular desde que fue escrito por un programador no identificado que desapareció en agosto de 2009.
+
+
 
 ## Bibliografía
 
