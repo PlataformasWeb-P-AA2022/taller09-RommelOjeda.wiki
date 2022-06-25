@@ -15,4 +15,4 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 
 - Node.js es un entorno que le permite ejecutar código JavaScript en el lado del servidor. Está basado en eventos y es asíncrono. Es extremadamente rápido y, si bien es de un solo subproceso, es altamente escalable. Por estas razones, Node.js es extremadamente popular y tiene una gran comunidad. Node.js es especialmente valioso porque ofrece la capacidad de usar Javascript en todas partes: front-end, de nivel medio o del lado del servidor.
 
-![Texto alternativo opcional si no se carga la imagen](https://www.startechup.com/wp-content/uploads/January-11-2021-Nodejs-What-it-is-used-for-and-when-where-to-use-it-for-your-enterprise-app-development.jpg)
+![Texto alternativo opcional si no se carga la imagen](https://s3-us-west-2.amazonaws.com/devcodepro/media/tutorials/instalacion-de-nodejs-en-ubuntu-t1.jpg)
