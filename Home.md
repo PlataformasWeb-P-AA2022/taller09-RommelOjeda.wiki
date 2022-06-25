@@ -11,6 +11,11 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 
 ## Clasificación de Frameworks
 
+### jQuery
+- jQuery es una biblioteca de JavaScript rápida, pequeña y rica en funciones. Hace que cosas como el recorrido y la manipulación de documentos HTML, el manejo de eventos, la animación y Ajax sean mucho más simples con una API fácil de usar que funciona en una multitud de navegadores. Con una combinación de versatilidad y extensibilidad, jQuery ha cambiado la forma en que millones de personas escriben JavaScript.
+
+![Texto alternativo opcional si no se carga la imagen](https://www.acens.com/comunicacion/wp-content/images/2016/12/word-image-1.png)
+
 ### Node.js
 
 - Node.js es un entorno que le permite ejecutar código JavaScript en el lado del servidor. Está basado en eventos y es asíncrono. Es extremadamente rápido y, si bien es de un solo subproceso, es altamente escalable. Por estas razones, Node.js es extremadamente popular y tiene una gran comunidad. Node.js es especialmente valioso porque ofrece la capacidad de usar Javascript en todas partes: front-end, de nivel medio o del lado del servidor.
