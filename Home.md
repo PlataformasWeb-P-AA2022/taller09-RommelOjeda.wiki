@@ -21,3 +21,8 @@ A framework, o software frameworkes una plataforma que proporciona una base para
 - .Net es gratuito, multiplataforma y permite la construcción de diferentes tipos de aplicaciones. Mientras tanto, tiene una API consistente común a todas las implementaciones de .NET. Hay una comunidad grande y próspera a la que puede acudir para obtener ayuda. También es independiente del anfitrión y ligero. Los casos de uso típicos son web, móvil, escritorio, juegos e IoT.
 
 ![Texto alternativo opcional si no se carga la imagen](https://www.programaenlinea.net/wp-content/uploads/2020/07/net-1.png)
+
+### Angular
+- Angular es uno de los marcos web populares para el desarrollo front-end. Permite la construcción de aplicaciones web altamente escalables y de alto rendimiento. Está especialmente diseñado para simplificar la creación de interfaces de usuario y superar las restricciones de otras tecnologías existentes. Angular es el más adecuado para la mayoría de las aplicaciones web empresariales y dinámicas.
+
+![Texto alternativo opcional si no se carga la imagen](https://res.cloudinary.com/practicaldev/image/fetch/s--DYfpZirq--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/990/1%2AOc2PsJ-QKOUG2I8J3HNmWQ.png)
