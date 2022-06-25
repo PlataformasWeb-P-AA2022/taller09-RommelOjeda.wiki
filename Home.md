@@ -54,7 +54,7 @@ Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumo
 #### Frameworks para Ruby
 - Ruby on Rails
 
-Es considerado como uno de los mejores frameworks ruby. Fue el lenguaje principal en el desarrollo de grandes proyectos como Twitter y ayudó a que el idioma impulsara a la comunidad. A menudo denominado Rails, Ruby on Rails es un marco de desarrollo web con una estructura de control MVC.
+    - Es considerado como uno de los mejores frameworks ruby. Fue el lenguaje principal en el desarrollo de grandes proyectos como Twitter y ayudó a que el idioma impulsara a la comunidad. A menudo denominado Rails, Ruby on Rails es un marco de desarrollo web con una estructura de control MVC.
 
 - Sinatra
 
