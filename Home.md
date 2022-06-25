@@ -45,3 +45,8 @@ La mayoría de las aplicaciones de software, incluidas las aplicaciones basadas 
 - Angular es uno de los marcos web populares para el desarrollo front-end. Permite la construcción de aplicaciones web altamente escalables y de alto rendimiento. Está especialmente diseñado para simplificar la creación de interfaces de usuario y superar las restricciones de otras tecnologías existentes. Angular es el más adecuado para la mayoría de las aplicaciones web empresariales y dinámicas.
 
 ![Texto alternativo opcional si no se carga la imagen](https://res.cloudinary.com/practicaldev/image/fetch/s--DYfpZirq--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/990/1%2AOc2PsJ-QKOUG2I8J3HNmWQ.png)
+
+## Bibliografía
+
+- Most Popular Programming Languages and Frameworks for 2022. (s. f.). Softermii. Recuperado 24 de junio de 2022, de https://www.softermii.com/blog/top-programming-languages-and-frameworks-for-software-development
+- Languages and Frameworks For Programming in 2022. (2022, 11 junio). Digital.Com. Recuperado 24 de junio de 2022, de https://digital.com/best-web-hosting/languages-and-frameworks/
